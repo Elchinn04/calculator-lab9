@@ -51,8 +51,10 @@ export default function Calculator() {
         <button onClick={() => handleButtonClick('-')} data-testid="btn-subtract">-</button>
         
         <button onClick={() => handleButtonClick('0')} data-testid="btn-0">0</button>
+        <button onClick={() => handleButtonClick('E')} data-testid="btn-e">E</button>
         <button onClick={handleClear} data-testid="btn-clear">C</button>
         <button onClick={handleEquals} data-testid="btn-equals">=</button>
+        
         <button onClick={() => handleButtonClick('+')} data-testid="btn-add">+</button>
       </div>
     </div>
